@@ -19,7 +19,7 @@ namespace ProgressionPacing
         {
             GetSettings<ProgressionPacingModSettings>();
             var harmony = new Harmony("ProgressionPacingMod");
-            harmony.PatchAll();
+            harmony.PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
             QuestChainCompat.ApplyPatch(harmony);
             RealRuinsCompat.ApplyPatch(harmony);
             LeviathansCompat.ApplyPatch(harmony);
